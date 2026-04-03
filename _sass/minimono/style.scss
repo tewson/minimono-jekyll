@@ -62,6 +62,22 @@ article {
   padding-bottom: 1rem;
 }
 
+table {
+  &, th, td {
+    border: 1px solid black;
+  }
+
+  border-collapse: collapse;
+
+  tr:nth-child(2n) {
+    background-color: #CCC;
+  }
+
+  td {
+    padding: 3px;
+  }
+}
+
 @media (max-width: 639px) {
   .layout-container {
     padding-left: 20px;
